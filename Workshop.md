@@ -3,8 +3,9 @@ The purpose of this workshop is to give an introduction to data processing with 
 # Setup
 
 ## Requirements
-* Java 8
+* Java 8 SDK
 * Git
+* Gradle
 * Code editor of choice
 
 ## Dev setup
