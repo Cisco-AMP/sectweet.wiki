@@ -1,4 +1,4 @@
-The purpose of this workshop is to give an introduction to data processing with Flink.
+The purpose of this workshop is to give an introduction to data processing with [Apache Flink](https://flink.apache.org/).
 
 # Setup
 
@@ -21,3 +21,6 @@ The purpose of this workshop is to give an introduction to data processing with 
 3. Select "Use Gradle 'wrapper' task configuration"
 4. Hit OK and IntelliJ will start downloading dependencies
 
+## Additional Readings
+https://www.oreilly.com/ideas/the-world-beyond-batch-streaming-101  
+https://www.oreilly.com/ideas/the-world-beyond-batch-streaming-102
