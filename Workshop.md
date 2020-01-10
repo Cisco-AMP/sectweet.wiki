@@ -9,7 +9,7 @@ The purpose of this workshop is to give an introduction to data processing with 
 
 ## Dev setup
 1. Check out this repo  
-``` git clone https://github.com/maxinechan/sectweet.git ```
+``` git clone https://github.com/Cisco-AMP/sectweet.git ```
 2. Build  
 ``` ./gradlew clean build ```
 3. All tests should pass  
