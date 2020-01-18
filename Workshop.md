@@ -1,4 +1,8 @@
-The purpose of this workshop is to give an introduction to data processing with [Apache Flink](https://flink.apache.org/).
+## Workshop: Introduction to data processing with [Apache Flink](https://flink.apache.org/)
+
+### If you want to follow along and build this project, please complete the 'Dev setup' and 'Running the project - Option 1' steps.  
+  
+The slides will be up a few days after BC Hacks is complete.  
 
 # Setup
 
