@@ -13,11 +13,13 @@ The slides will be up a few days after BC Hacks is complete.
 * Code editor of choice
 
 ## Dev setup
-1. Check out this repo  
-``` git clone https://github.com/Cisco-AMP/sectweet.git ```
-2. Build  
+1. Clone this repo  
+``` git clone https://github.com/Cisco-AMP/sectweet.git ``` 
+2. Check out the workshop version  
+``` git checkout tags/v0.1.workshop ```  
+3. Build  
 ``` ./gradlew clean build ```
-3. All tests should pass  
+4. All tests should pass  
 ``` ./gradlew test ```
 
 ## Running the project
